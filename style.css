@@ -1,0 +1,155 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Fundo animado com gradiente */
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(270deg, #00c6ff, #0072ff);
+    background-size: 400% 400%;
+    animation: gradientMove 8s ease infinite;
+}
+
+/* Animação do fundo */
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Container principal */
+.container, .comtainer {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    border: 2px solid rgba(255, 255, 255, 0.908);
+    border-radius: 25px;
+    padding: 40px 35px;
+    width: 340px;
+    text-align: center;
+    color: #fff;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.25);
+    transition: all 0.3s ease;
+}
+
+.container:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 40px rgba(255, 255, 255, 0.3);
+}
+
+/* Caixa de pesquisa */
+.box-large {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(241, 239, 239, 0.2);
+    border-radius: 40px;
+    padding: 10px 18px;
+    margin-bottom: 25px;
+    box-shadow: inset 0 0 8px rgba(255, 255, 255, 0.2);
+}
+
+.box-large input {
+    border: none;
+    background: transparent;
+    color: #fff;
+    width: 85%;
+    font-size: 17px;
+    outline: none;
+}
+
+.box-large input::placeholder {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.box-large img {
+    width: 25px;
+    cursor: pointer;
+    filter: drop-shadow(0 0 5px #fff);
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.box-large img:hover {
+    transform: scale(1.2);
+    filter: drop-shadow(0 0 10px #00ffff);
+}
+
+/* Títulos e dados */
+#Ncidade {
+    font-size: 28px;
+    font-weight: 600;
+    margin-top: 10px;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.6);
+}
+
+#temperatura {
+    font-size: 58px;
+    font-weight: 700;
+    margin: 10px 0;
+    text-shadow: 0 0 10px #fff, 0 0 25px #00ffff;
+}
+
+#umidade {
+    font-size: 20px;
+    opacity: 0.9;
+    color: #d9faff;
+}
+
+/* Box da previsão */
+.box-small {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#previsao {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #fff;
+    text-shadow: 0 0 10px #00ffff;
+    letter-spacing: 1px;
+    animation: fadeIn 1s ease-in;
+}
+
+/* Ícone do tempo */
+#img-icon {
+    width: 90px;
+    height: 90px;
+    filter: drop-shadow(0 0 10px #fff);
+    animation: pulse 3s infinite ease-in-out;
+}
+
+/* Animações extras */
+@keyframes pulse {
+    0%, 100% { transform: scale(1); filter: drop-shadow(0 0 10px #00ffff); }
+    50% { transform: scale(1.1); filter: drop-shadow(0 0 20px #00cfff); }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsividade */
+@media (max-width: 420px) {
+    .container, .comtainer {
+        width: 90%;
+        padding: 25px;
+    }
+
+    #temperatura {
+        font-size: 45px;
+    }
+
+    #Ncidade {
+        font-size: 22px;
+    }
+}

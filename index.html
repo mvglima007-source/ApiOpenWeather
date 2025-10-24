@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>previsão do tempo</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+
+<body>
+    <main>
+        <div class="comtainer">
+            <div class="box-large">
+                <input type="text" id="cidade" placeholder="Digite a Cidade">
+                <img src="./assets/search.png" alt="pesquisa" id="img-pesquisa" onclick="pesquisarCidade()">
+
+            </div>
+
+            <h2 id="Ncidade"></h2>
+            <h2 id="temperatura"></h2>
+            <h2 id="umidade"></h2>
+
+            <div class="box-small">
+                <h2 id="previsao"></h2>
+                <img src="./assets/sun.png" alt="img-icon" id="img-icon">
+            </div>
+
+        </div>
+    </main>
+</body>
+
+</html>
